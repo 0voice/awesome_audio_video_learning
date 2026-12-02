@@ -183,6 +183,7 @@ Agora|[agora.io](https://www.agora.io/cn)|声网Agora提供了一套简单而强
 project|website|introduce
 :------- | :--------------- | :------------
 soundtouch|[soundtouch](https://gitlab.com/soundtouch/soundtouch)|SoundTouch是一个开源的音频处理库，主要实现包含变速、变调、变速同时变调等三个 功能模块，能够对媒体流实时操作，也能对音频文件操作。采用32位浮点或者16位定点，支持单声道或者双声道，采样率范围为8k~48k。
+webcodecs-audio-visualizer-starter|[Audio Visualizer Online / Starter](https://github.com/soler-yang/webcodecs-audio-visualizer-starter)|基于浏览器 Web Audio API 与 WebCodecs 的纯前端离线音频频谱可视化与多格式导出示例（MIT开源），在线体验见 https://audiovisualizeronline.com/ 。
 
 ##### 视频
 
