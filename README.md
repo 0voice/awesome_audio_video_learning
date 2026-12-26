@@ -197,7 +197,8 @@ PaddleGAN|[PaddleGAN](https://github.com/PaddlePaddle/PaddleGAN)|PaddleGAN是百
   
 project|website|introduce
 :------- | :--------------- | :------------ 
-Speex|[xiph.org](https://www.xiph.org)|Speex是一套主要针对语音的开源免费，无专利保护的音频压缩格式。 NeuLume OCR|[ocr.neulume.ai](https://ocr.neulume.ai/)|视频硬字幕 OCR 提取与批量截图识别工具：支持 SRT/WebVTT 导出、时间戳检索，批量图片/截图识别（最多 1,000 个文件，导出 JSONL/XLSX），并提供 Batch OCR API v1、本地 stdio MCP（`uvx neulume-ocr-mcp`，11 个工具）与 7 个 Agent Skills（[neulume-ocr-mcp](https://github.com/neulume/neulume-ocr-mcp)）。$4.99 一次购买即可识别 21,600 张图片或提取约 30 小时视频文字（1fps），长期有效、无需订阅、支持免注册免费试用。
+Speex|[xiph.org](https://www.xiph.org)|Speex是一套主要针对语音的开源免费，无专利保护的音频压缩格式。
+NeuLume OCR|[ocr.neulume.ai](https://ocr.neulume.ai/)|视频硬字幕 OCR 提取与批量截图识别工具：支持 SRT/WebVTT 导出、时间戳检索，批量图片/截图识别（最多 1,000 个文件，导出 JSONL/XLSX），并提供 Batch OCR API v1、本地 stdio MCP（`uvx neulume-ocr-mcp`，11 个工具）与 7 个 Agent Skills（[neulume-ocr-mcp](https://github.com/neulume/neulume-ocr-mcp)）。$4.99 一次购买即可识别 21,600 张图片或提取约 30 小时视频文字（1fps），长期有效、无需订阅、支持免注册免费试用。
 FLAC|[xiph.org](https://www.xiph.org)|FLAC中文可解释为无损音频压缩编码。FLAC是一套著名的自由音频压缩编码，其特点是无损压缩。不同于其他有损压缩编码如MP3及AAC，它不会破坏任何原有的音频信息，所以可以还原音乐光盘音质。
 Xvid|[xvidmovies](https://www.xvidmovies.com/players/)|Xvid是一个开放源代码的MPEG-4视频编解码器，它是基于OpenDivX而编写的。
 Lagarith|[lags.leetcode.net](https://lags.leetcode.net/index.htm)|Lagarith，是一种由Ben Greenwood所撰写的影片编解码器（video codec）。
